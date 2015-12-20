@@ -7,6 +7,7 @@ Welcome to the Sphero-Server wiki!
 デバイス - (WebSocket) - node.js サーバー - (Bluetooth) - Sphero
 
 ## WebSocket コマンドについて
+[WebSocket コマンド](https://github.com/shundroid/Sphero-Server/wiki/WebSocket-コマンド/)を参照。
 
 ## 問題点
 - 通信で多少のラグが発生する

@@ -1,6 +1,7 @@
 Welcome to the Sphero-Server wiki!  
 ## 概要
 - Bluetooth非対応デバイスでも、Spheroを操作したい！(fx0, flame, CHIRIMEN)とか
+- ネットワーク環境が必要
 - ServerになるPCは、Bluetoothが必要。
   
 ## 仕組み

@@ -16,6 +16,6 @@ Welcome to the Sphero-Server wiki!
 
 ## アドオンを使ってやる方法もある
 - こちらのやり方だとラグが大きくなる
-- アドオンでやるとブラウザ互換が大きくなる。このやり方だとWebSocket対応ブラウザならどれでもできる。
+- アドオンでやるとブラウザ互換が悪くなる。このやり方だとWebSocket対応ブラウザならどれでもできる。
 
 > クライアント側は、Internet Explorer 10（含むモバイル）、Mozilla Firefox 6 (Firefox for Mobile 7)、Google Chrome 4 (含むモバイル)、Safari 5 (含むiOS 4.2以降)、Opera 12.10（含むモバイル）、Android 4.4、BlackBerry 7 (要設定)で実装されている。
